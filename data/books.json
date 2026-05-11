@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "El principito",
+    "authorId": "1",
+    "publisherId": "1"
+  },
+  {
+    "id": "608bb122-d7a5-42fd-a964-5856f7811c4f",
+    "title": "Harry Potter",
+    "authorId": "1",
+    "publisherId": "1"
+  },
+  {
+    "id": "2dba054b-9090-4a75-8dd3-075511f8b474",
+    "title": "Romina",
+    "authorId": "2",
+    "publisherId": "2"
+  },
+  {
+    "id": "a972d34c-5a5f-4a50-b49f-f62fd465e578",
+    "title": "Última Prueba",
+    "authorId": "1",
+    "publisherId": "1"
+  }
+]

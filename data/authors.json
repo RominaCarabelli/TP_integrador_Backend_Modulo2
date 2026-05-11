@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1",
+    "name": "Antoine de Saint-Exupéry",
+    "nationality": "Frances"
+  },
+  {
+    "id": "1e55530b-c601-4f23-9e44-eaef485294c5",
+    "name": "Julio Cortazar",
+    "nationality": "Argentina"
+  },
+  {
+    "id": "3e79c39c-9cc7-49d7-8760-d2abceefd9da",
+    "name": "Última Prueba",
+    "nationality": "Mexíco"
+  }
+]
